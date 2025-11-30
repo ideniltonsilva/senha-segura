@@ -1,8 +1,8 @@
-# Gerador de Senhas Seguras (Python)
+# Gerador de Senhas Seguras
 
 Este projeto é um **gerador de senhas seguras** via linha de comando (CLI), usando `secrets` para aleatoriedade criptográfica e cálculo de entropia aproximada.
 
-## 🚀 Como usar
+# 🚀 Como usar
 
 ```bash
 # Gerar 1 senha padrão (16 caracteres)
@@ -32,20 +32,3 @@ python gerador_senhas_cli.py -t 24 --sem-simbolos --sem-requisitos
 
 ## 📄 Licença
 Este projeto é licenciado sob a **MIT License**. Veja o arquivo `LICENSE` para detalhes.
-
-## 🧩 Próximos passos (idéias)
-- Adicionar modo **passphrase** (frases-senha) com lista de palavras.
-- Exportar senhas para **CSV** (com timestamp e parâmetros usados).
-- Empacotar como **pacote Python** (`pip install`).
-
-## 🗂️ Como publicar no GitHub
-1. Crie um repositório, por exemplo: `gerador-senhas-python`.
-2. No terminal, dentro da pasta do projeto:
-   ```bash
-   git init
-   git add gerador_senhas_cli.py README.md LICENSE .gitignore
-   git commit -m "Adiciona gerador de senhas CLI"
-   git branch -M main
-   git remote add origin https://github.com/SEU_USUARIO/gerador-senhas-python.git
-   git push -u origin main
-   ```
